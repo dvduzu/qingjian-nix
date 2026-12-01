@@ -19,11 +19,11 @@
     "qingjian": {
       "flake": false,
       "locked": {
-        "lastModified": 1796008242,
-        "narHash": "sha256-JUtPBqgGqc7JJsvn82DyG6iyeHJZkhLvvO8fjZ49QWc=",
+        "lastModified": 1796128282,
+        "narHash": "sha256-B2ado8l21By+CtAFPX0l3e+eSkylblj1Hhy0MYXQNgY=",
         "owner": "qingjian-team",
         "repo": "qingjian",
-        "rev": "e0674e7cd28c9874996e82a917960ef2dae9b1d4",
+        "rev": "1aa1e3d61ebbeeb7291a4790a1c168470435b584",
         "type": "github"
       },
       "original": {
