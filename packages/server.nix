@@ -22,7 +22,7 @@ rustPlatform.buildRustPackage {
     cargoTestFlags = "-p qingjian-linux-server";
   };
 
-  cargoHash = "sha256-YDrDH3q0PBoUEdB+79Dt8EqFbAdoZr/71fGd9v6yuNE=";
+  cargoHash = "sha256-4IobVroCVJg/8DzQLV17aX5TD02zedHgAJDcpVY++Hc=";
 
   installPhase = ''
     mkdir -p "$out/bin"
